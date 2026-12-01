@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AquaSmart - ODS 6</title>
+    <link rel="stylesheet" href="a.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>💧 AquaSmart</h2>
+        <nav>
+            <a href="#problema">Problema</a>
+            <a href="#solucion">Solución</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Cuidemos el agua con tecnología</h1>
+        <p>Una página sencilla para detectar fugas de agua a tiempo en tu hogar.</p>
+        <a href="#solucion" class="btn">Ver proyecto</a>
+    </section>
+
+    <section id="problema" class="caja">
+        <h2>¿Cuál es el problema?</h2>
+        <p>Muchas veces hay fugas de agua en las tuberías que no se ven a simple vista. Eso hace que se desperdicie un
+            recurso vital y que paguemos más de lo debido.</p>
+    </section>
+
+    <section id="solucion" class="caja alt">
+        <h2>Nuestra Solución</h2>
+        <p>La idea es usar una app web sencilla que avise cuando hay un consumo extraño de agua.</p>
+
+        <div class="simulador">
+            <h3>Simulador del sensor</h3>
+            <p id="texto-estado">Estado: Todo normal 🟢</p>
+            <button id="btn-probar">Simular fuga</button>
+        </div>
+    </section>
+
+    <section id="contacto" class="caja">
+        <h2>¿Quieres saber más?</h2>
+        <form id="form-contacto">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+        <p id="mensaje"></p>
+    </section>
+
+
+
+    <script src="a.js"></script>
+</body>
+
+</html>
